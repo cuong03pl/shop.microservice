@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Shop.ProductService.API\\Shop.ProductService.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
